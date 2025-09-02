@@ -1,0 +1,20 @@
+/* Styles personnalisés pour react-select */
+.react-select-container {
+  width: 100%;
+  font-size: 0.875rem;
+}
+
+.react-select__control {
+  min-height: 42px;
+  border-radius: 0.5rem;
+  border-color: #e5e7eb;
+}
+
+.react-select__control--is-focused {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.react-select__menu {
+  z-index: 10;
+}
